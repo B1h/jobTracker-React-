@@ -1,6 +1,6 @@
 import axios from "axios"
 
-const API_URL = "http://localhost:3000/applications"
+const API_URL = "https://jobtracker-react-frontend-new.onrender.com/applications"
 export const fetchApplications =  ()=> axios.get(API_URL)
 
 export const addApplication = (data)=>axios.post(API_URL,data)
